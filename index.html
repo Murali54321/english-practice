@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>English Practice for Murali</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Daily English Practice</h1>
+    <p id="quote"></p>
+  </header>
+  
+  <section id="words">
+    <h2>Advanced Words for Today</h2>
+    <ul id="word-list"></ul>
+  </section>
+  
+  <section id="reading">
+    <h2>Reading Practice</h2>
+    <p id="reading-text"></p>
+    <p><em>(Click this passage once you finish reading to mark it as read.)</em></p>
+  </section>
+
+  <section id="typing">
+    <h2>Typing Practice</h2>
+    <p id="typing-prompt"></p>
+    <textarea id="typing-input" rows="4" cols="50" placeholder="Type your sentence here"></textarea>
+    <button id="typing-submit">Submit</button>
+  </section>
+  
+  <section id="speaking">
+    <h2>Speaking Practice</h2>
+    <button id="record-btn">Record</button>
+    <button id="stop-btn" disabled>Stop</button>
+    <div id="recordings-list"></div>
+  </section>
+  
+  <section id="progress">
+    <h2>Your Progress</h2>
+    <p>Streak: <span id="streak-count">0</span> days</p>
+    <p>Sessions Completed: <span id="session-count">0</span></p>
+    <div class="progress-bar-container">
+      <div class="progress-bar" id="progress-bar"></div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
