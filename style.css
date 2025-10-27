@@ -1,0 +1,89 @@
+/* Style for English Practice site */
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f9fc;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  text-align: center;
+  padding: 1rem;
+  background-color: #2a6f97;
+  color: white;
+}
+
+section {
+  background-color: #ffffff;
+  margin: 1rem auto;
+  padding: 1rem;
+  border-radius: 8px;
+  max-width: 800px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+h2 {
+  color: #2a6f97;
+}
+
+#quote {
+  font-style: italic;
+  margin-top: 0.5rem;
+}
+
+#word-list {
+  list-style-type: disc;
+  margin-left: 1.5rem;
+}
+
+#typing-input {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-top: 0.5rem;
+}
+
+button {
+  background-color: #2a6f97;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 0.5rem 1rem;
+  margin-top: 0.5rem;
+  cursor: pointer;
+}
+
+button[disabled] {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+button:hover:not([disabled]) {
+  background-color: #1e4d70;
+}
+
+.progress-bar-container {
+  width: 100%;
+  background-color: #e0e0e0;
+  height: 10px;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-top: 0.5rem;
+}
+
+#progress-bar {
+  background-color: #4caf50;
+  width: 0%;
+  height: 100%;
+  transition: width 0.3s ease;
+}
+
+@media (max-width: 600px) {
+  section {
+    margin: 0.5rem;
+    padding: 0.75rem;
+  }
+}
